@@ -1,0 +1,31 @@
+# local configs
+.vscode/
+.env
+
+# ignore forecast engine environment
+forecast_engine_env/
+rbf/
+
+# results folder
+outputs/
+data/interim/
+
+# ignore cache files
+__pycache__/
+
+
+marico_vault_log.log
+
+
+logs.txt
+experiment_id.txt
+
+
+experiment_id.txt
+
+MTECOM_Keys_Month_Sales_count_to_filter.xlsx
+Output_Check.xlsx
+
+.git/
+
+
